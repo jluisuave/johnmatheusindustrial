@@ -1,4 +1,4 @@
-{const FORM_URL='';
+{const FORM_URL='https://script.google.com/macros/s/AKfycbyRRovhOKA3R2kQ98FTeNaZpVfhGms87bZCnKnNiFMG1z3-x0gJCc3ty-sJh1DD7Zh3/exec';
 const $=i=>document.getElementById(i),A=(s,r=document)=>[...r.querySelectorAll(s)];
 // menu
 document.addEventListener('click',e=>{if(!e.target.closest('.mn'))A('.mn').forEach(d=>d.open=false)});
