@@ -117,3 +117,4 @@ footer nav{all:unset;display:flex;flex-wrap:wrap;gap:0 26px}footer nav a{color:#
 @media(max-width:460px){.lo b{font-size:18px}.lo span{font-size:13px}nav{gap:10px}}
 
 .ct p a[href^=mailto],footer p a[href^=mailto]{color:inherit}.hp{position:absolute!important;left:-9999px!important;height:1px;overflow:hidden}
+.lo{display:flex;align-items:center;gap:11px}.lo img{width:auto;height:38px;flex:none}@media(max-width:460px){.lo img{height:32px}.lo{gap:9px}}
