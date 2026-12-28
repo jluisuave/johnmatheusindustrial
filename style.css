@@ -149,9 +149,9 @@ footer nav{all:unset;display:flex;flex-wrap:wrap;gap:0 26px}footer nav a{color:#
 .duo{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:10px;position:relative}
 .duo img,.fld img{display:block;width:100%;object-fit:cover;border-radius:10px}
 .duo>img:first-child{aspect-ratio:1/1.08;object-position:50% 12%;border:1px solid var(--line);background:#fff}
-.duo .rc{position:absolute;inset:0 0 0 auto;width:calc((100% - 10px)/2.62);display:grid;grid-template-rows:minmax(0,2.5fr) minmax(0,1fr);gap:10px}
-.duo .rc img{height:100%;min-height:0;object-position:50% 12%}
-.duo .rc img+img{object-position:50% 50%}
+.duo .rc{position:absolute;inset:0 0 0 auto;width:calc((100% - 10px)/2.62)}
+.duo .rc img{position:absolute;top:0;left:0;height:calc((100% - 10px)*.7143);object-position:50% 12%}
+.duo .rc img+img{top:auto;bottom:0;height:calc((100% - 10px)*.2857);object-position:50% 50%}
 .fld{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
 .fld img{aspect-ratio:1;object-position:30% 20%}
 @media(max-width:820px){.me.mid{grid-template-columns:minmax(0,1fr)}}
