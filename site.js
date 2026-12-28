@@ -8,7 +8,7 @@ let mem=null;try{mem=sessionStorage}catch(e){}
 if($('owners-addr')&&mem){const a=mem.getItem('addr');if(a){$('owners-addr').value=a;mem.removeItem('addr')}}
 // sending
 const post=async o=>{const r=await fetch(FORM_URL,{method:'POST',body:new URLSearchParams(o)});const j=await r.json();if(!j.ok)throw 0};
-const FAIL='That didn\'t go through. Call me at <a href="tel:+18173125142">+1 817-312-5142</a> or email <a href="mailto:john@panthercg.com">john@panthercg.com</a>.';
+const FAIL='That didn\'t go through. Call my cell at <a href="tel:+18173125142">+1 817-312-5142</a> or email <a href="mailto:john@panthercg.com">john@panthercg.com</a>.';
 const src=()=>{let r='';try{r=document.referrer?new URL(document.referrer).hostname:''}catch(e){}return r===location.hostname?'':r};
 // listing filters
 A('.cards').forEach(g=>{const s=g.closest('section'),bs=A('.sg button',s),n=s.querySelector('.none');let f=bs.find(b=>b.getAttribute('aria-pressed')==='true').dataset.f;const t=s.querySelector('#fl-type'),m=s.querySelector('#fl-market');
